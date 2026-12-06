@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 :root {
+  --font-sans: "Inter";
+  --font-serif: "Newsreader";
+  --font-mono: "JetBrains Mono";
   --bg-parchment: #f7f6f2;
   --bg-surface: #ffffff;
   --bg-subtle: #f3f1eb;
