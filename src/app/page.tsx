@@ -16,6 +16,7 @@ export default function HomePage() {
       languages={SUPPORTED_LANGUAGES}
       disclaimer={LEGAL_DISCLAIMER_TEXT}
       hasServerKey={Boolean(resolveApiKey(null))}
+      
     />
   );
 }
